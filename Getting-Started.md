@@ -16,7 +16,7 @@ AVR-Net-IO board (Art.Nr. 810 058 or 810 073) from [Pollin](http://www.pollin.de
 See AddAutoReset for   instructions to add this to your board.
   * an AVR isp programmer, or an other arduino board
   * The Arduino software version 0022 or later.
-  * the [zip-file](http://code.google.com/p/avr-netino/downloads/list) with avr-netino
+  * the [zip-file](https://github.com/cniweb/avr-netino/releases) with avr-netino
   * optional: Add-on for AVR-Net-IO
 
 # Installation #
