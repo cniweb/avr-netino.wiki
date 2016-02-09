@@ -13,7 +13,7 @@ AVR-Net-IO board (Art.Nr. 810 058 or 810 073) from [Pollin](http://www.pollin.de
 
 # What you need #
   * An AVR-Net-IO board with ATmega32/ATmega644(p) and _auto reset_ feature.
-See [[Add Auto Reset]] for   instructions to add this to your board.
+    See [[Add Auto Reset]] for   instructions to add this to your board.
   * An AVR isp programmer, or an other arduino board
   * The Arduino software version 0022 or later.
   * The Source code file [(zip or tar.gz)](https://github.com/cniweb/avr-netino/releases)
