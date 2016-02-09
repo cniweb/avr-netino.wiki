@@ -8,8 +8,8 @@ AVR-Net-IO board (Art.Nr. 810 058 or 810 073) from [Pollin](http://www.pollin.de
 # Contents #
   * What you need
   * Installation
-  * burning bootloader
-  * running sketches
+  * Burning bootloader
+  * Running sketches
 
 # What you need #
   * An AVR-Net-IO board with ATmega32/ATmega644(p) and _auto reset_ feature.
@@ -24,17 +24,18 @@ AVR-Net-IO board (Art.Nr. 810 058 or 810 073) from [Pollin](http://www.pollin.de
   1. Unpack the avr-netino-`*`.zip file in the arduino installation directory. This will add avrnetio under hardware and patch SD lib in libraries. Libraries for the Add-on hardware are installed too.
   1. If you install from the mercurial repository, you have to compile the bootloader and to create the boards.txt file in hardware/avrnetio/.
 
-# burning bootloader #
-  1. connect your board with your isp programmer
-  1. start arduino ide
-  1. select avrnetio w/ _your ATmega_ from **Tools->Board**
-  1. select **Tools->Programmer->_your programmer_**
-  1. select **Tools->Burn Bootloader**
+# Burning bootloader #
+  1. Connect your board with your isp programmer
+  1. Start arduino ide
+  1. Select avrnetio w/ _your ATmega_ from **Tools->Board**
+  1. Select **Tools->Programmer->_your programmer_**
+  1. Select **Tools->Burn Bootloader**
 
-# running sketches #
-  1. connect your board via RS232 (a USB to RS232 cable will be ok)
-  1. start arduino ide
-  1. write a sketch or load an example - look at [[What You Get]] for differences to arduino boards
-  1. select avrnetio w/ _your ATmega_ from **Tools->Board**
-  1. hit upload button
+# Running sketches #
+  1. Connect your board via RS232 (a USB to RS232 cable will be ok)
+  1. Start arduino ide
+  1. Write a sketch or load an example - look at [[What You Get]] for differences to arduino boards
+  1. Select avrnetio w/ _your ATmega_ from **Tools->Board**
+  1. Hit upload button
+
 > Have fun.
